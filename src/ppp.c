@@ -1821,7 +1821,7 @@ static int ppp_res(int post, const obsd_t *obs, int n, const double *rs,
             }
 
             /* residual */
-            v[nv]=y-(r+cdtr+dcb-CLIGHT*dts[i*2]+dtrp+C*dion+bias-shapiro);
+            v[nv]=y-(r+cdtr+dcb-CLIGHT*dts[i*2]+dtrp+C*dion+bias+shapiro);
 
             if (j%2==0) rtk->ssat[sat-1].resc[j/2]=v[nv];
             else        rtk->ssat[sat-1].resp[j/2]=v[nv];
